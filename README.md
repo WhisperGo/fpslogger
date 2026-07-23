@@ -14,7 +14,9 @@ counter is exposed for OpenGL applications.
 
 ## Build
 
+```
 ./gradlew build
+```
 
 The built jar appears in `build/libs/`. Place it in `.minecraft/mods/`
 together with Fabric API.
@@ -30,12 +32,12 @@ Columns:
 |--------------|--------------------------------------|
 | epoch_millis | Unix timestamp in milliseconds       |
 | wall_clock   | Local time, HH:mm:ss                 |
-| fps          | Value of MinecraftClient.getCurrentFps() |
+| fps          | Value of `MinecraftClient.getCurrentFps()` |
 
 The mod reads the frame counter the client already maintains and appends
 one row per second. It performs no rendering work and adds no per-frame
 overhead.
 
-## Licence
+## License
 
 MIT. See LICENSE.
