@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "fpslogger",
+  "version": "${version}",
+  "name": "FPS Logger",
+  "description": "Mencatat FPS Minecraft ke CSV setiap 1 detik untuk keperluan benchmark.",
+  "authors": [
+    "Kevin"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.kevin.fpslogger.FpsLoggerClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
